@@ -5,3 +5,44 @@ g:\SPT MODDING FILES\Legs OFFICIAL\obj\Debug\Legs.AssemblyInfoInputs.cache
 g:\SPT MODDING FILES\Legs OFFICIAL\obj\Debug\Legs.AssemblyInfo.cs
 g:\SPT MODDING FILES\Legs OFFICIAL\obj\Debug\Legs.csproj.CoreCompileInputs.cache
 g:\SPT MODDING FILES\Legs OFFICIAL\obj\Debug\Legs.sourcelink.json
+D:\Legs OFFICIAL\obj\Debug\Legs.csproj.AssemblyReference.cache
+D:\Legs OFFICIAL\obj\Debug\Legs.GeneratedMSBuildEditorConfig.editorconfig
+D:\Legs OFFICIAL\obj\Debug\Legs.AssemblyInfoInputs.cache
+D:\Legs OFFICIAL\obj\Debug\Legs.AssemblyInfo.cs
+D:\Legs OFFICIAL\obj\Debug\Legs.csproj.CoreCompileInputs.cache
+D:\Legs OFFICIAL\bin\Debug\Legs\bundles.json
+D:\Legs OFFICIAL\bin\Debug\Legs\data\assort.json
+D:\Legs OFFICIAL\bin\Debug\Legs\data\base.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomItems\items.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomItems\m754.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomItems\m9x39.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomItems\mk14.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomItems\PKP 1270.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomItems\Questitems.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomItems\STM-9 Switch.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomLootspawns\CustomSpawnpointsForced\sandbox_forced.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomLootspawns\CustomSpawnpointsForced\sandbox_high_forced.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Locales\en.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Locales\ru.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\QuestAssort\assort.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Quests\quest_definitions.json
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomWeaponPresets\presets.json
+D:\Legs OFFICIAL\bin\Debug\Legs\bundles\bear_beanie.bundle
+D:\Legs OFFICIAL\bin\Debug\Legs\bundles\bear_hat.bundle
+D:\Legs OFFICIAL\bin\Debug\Legs\bundles\leather_backpack.bundle
+D:\Legs OFFICIAL\bin\Debug\Legs\bundles\usec_beanie.bundle
+D:\Legs OFFICIAL\bin\Debug\Legs\bundles\usec_hat.bundle
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_Apex_Predator.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_AR.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_Dialed.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_DMR.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_Hooligan.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_Intro.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_PMC.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_Shotgun.png
+D:\Legs OFFICIAL\bin\Debug\Legs\db\CustomQuests\6748edbcb936f1098d4303e4\Images\House_SMG.png
+D:\Legs OFFICIAL\bin\Debug\Legs\Data\Legs.jpg
+D:\Legs OFFICIAL\bin\Debug\Legs\Legs.dll
+D:\Legs OFFICIAL\obj\Debug\Legs.dll
+D:\Legs OFFICIAL\obj\Debug\refint\Legs.dll
+D:\Legs OFFICIAL\obj\Debug\ref\Legs.dll

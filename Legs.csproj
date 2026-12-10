@@ -10,14 +10,18 @@
     <!-- The two lines below will set the output path for the binaries -->
     <OutputPath>bin\$(Configuration)\$(ProjectName)\$(AssemblyName)\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <StaticWebAssetsEnabled>false</StaticWebAssetsEnabled>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="SPTarkov.Common" Version="4.1.1" />
-    <PackageReference Include="SPTarkov.DI" Version="4.1.1" />
-    <PackageReference Include="SPTarkov.Server.Core" Version="4.1.1" />
-    <Reference Include="WTTServerCommonLib">
-      <HintPath>G:\SPT MODDING FILES\Legs OFFICIAL\WTT-ServerCommonLib.dll</HintPath>
-    </Reference>
+    <PackageReference Include="SPTarkov.Common" Version="4.1.2" />
+    <PackageReference Include="SPTarkov.DI" Version="4.1.2" />
+    <PackageReference Include="SPTarkov.Server.Core" Version="4.1.2" />
+    <PackageReference Include="WTT-ServerCommonLib" Version="3.0.8">
+      <ExcludeAssets>runtime</ExcludeAssets>
+    </PackageReference>
   </ItemGroup>
   <ItemGroup>
       <None Include="Data\**\*">
@@ -31,5 +35,8 @@
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
       <CopyToPublishDirectory>Always</CopyToPublishDirectory>
     </Content>   
+    <Content Remove="Pre-Gen Backup\**" />
+    <None Remove="Pre-Gen Backup\**" />
+    <Compile Remove="Pre-Gen Backup\**" />
   </ItemGroup>
 </Project>

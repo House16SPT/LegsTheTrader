@@ -173,11 +173,10 @@
                     "id": "6748f10e2664729a796b25c1",
                     "index": 0,
                     "type": "Experience",
-                    "value": "2500"
+                    "value": 2500
                 },
                 {
                     "id": "5d78c49786f7745041358b58",
-                    "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderUnlock"
                 }
@@ -291,14 +290,14 @@
                     "id": "6748f61d238eb2f9d6ff5ef5",
                     "index": 0,
                     "type": "Experience",
-                    "value": "2500"
+                    "value": 2500
                 },
                 {
                     "id": "6748f623e07c5464b8910970",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 }
             ]
         },
@@ -400,14 +399,14 @@
                     "id": "6748f69a96bc9b76902bd9f4",
                     "index": 0,
                     "type": "Experience",
-                    "value": "5000"
+                    "value": 5000
                 },
                 {
                     "id": "6748f69eeac8c3b3c050066b",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -424,7 +423,7 @@
                     ],
                     "target": "6748f6bf725fde39b4035101",
                     "type": "Item",
-                    "value": "25000"
+                    "value": 25000
                 }
             ]
         },
@@ -555,14 +554,14 @@
                     "id": "6749023d986459cd96bb8530",
                     "index": 0,
                     "type": "Experience",
-                    "value": "5500"
+                    "value": 5500
                 },
                 {
                     "id": "67490243c216e3e36a472a57",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -579,7 +578,7 @@
                     ],
                     "target": "6749024fa5ff42170c6b315c",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 },
                 {
                     "findInRaid": true,
@@ -596,7 +595,7 @@
                     ],
                     "target": "6749026263fb4736b1c58dd7",
                     "type": "Item",
-                    "value": "25000"
+                    "value": 25000
                 },
                 {
                     "id": "6749027086aeefed3698b667",
@@ -712,14 +711,14 @@
                     "id": "674902fd82fc82e3bb14f285",
                     "index": 0,
                     "type": "Experience",
-                    "value": "6500"
+                    "value": 6500
                 },
                 {
                     "id": "67490303404cb3175fb7d969",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.1"
+                    "value": 0.1
                 },
                 {
                     "findInRaid": true,
@@ -736,7 +735,7 @@
                     ],
                     "target": "6749030ff80393aec7a9657f",
                     "type": "Item",
-                    "value": "49560"
+                    "value": 49560
                 },
                 {
                     "findInRaid": true,
@@ -753,7 +752,7 @@
                     ],
                     "target": "6749031f981952928613afac",
                     "type": "Item",
-                    "value": "2"
+                    "value": 2
                 }
             ]
         },
@@ -944,7 +943,7 @@
                     ],
                     "target": "674903794232bd95c2b717a7",
                     "type": "Item",
-                    "value": "2"
+                    "value": 2
                 }
             ],
             "Success": [
@@ -952,14 +951,14 @@
                     "id": "67490466403de1df71e324cf",
                     "index": 0,
                     "type": "Experience",
-                    "value": "10234"
+                    "value": 10234
                 },
                 {
                     "id": "6749046d74ed3057c4bb7f90",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.5"
+                    "value": 0.5
                 },
                 {
                     "findInRaid": true,
@@ -976,7 +975,7 @@
                     ],
                     "target": "674904793246cafbd32ed527",
                     "type": "Item",
-                    "value": "99583"
+                    "value": 99583
                 },
                 {
                     "findInRaid": true,
@@ -993,7 +992,7 @@
                     ],
                     "target": "67490489c7929df47cc1d7c9",
                     "type": "Item",
-                    "value": "2"
+                    "value": 2
                 },
                 {
                     "id": "6749049236b49b7961145cc5",
@@ -1123,14 +1122,14 @@
                     "id": "674907a202fdef49c1b430a0",
                     "index": 0,
                     "type": "Experience",
-                    "value": "8500"
+                    "value": 8500
                 },
                 {
                     "id": "674907cc345a8692e8f55aa2",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -1147,7 +1146,7 @@
                     ],
                     "target": "674907d826c26a25636f1eb2",
                     "type": "Item",
-                    "value": "75000"
+                    "value": 75000
                 }
             ]
         },
@@ -1252,14 +1251,14 @@
                     "id": "674908e42f282c815c8e6ba8",
                     "index": 0,
                     "type": "Experience",
-                    "value": "9500"
+                    "value": 9500
                 },
                 {
                     "id": "674908ea60aa0c1d4c570c1a",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.1"
+                    "value": 0.1
                 },
                 {
                     "findInRaid": true,
@@ -1276,7 +1275,7 @@
                     ],
                     "target": "674908f7225acfbf6e260a72",
                     "type": "Item",
-                    "value": "40303"
+                    "value": 40303
                 },
                 {
                     "findInRaid": true,
@@ -1293,7 +1292,7 @@
                     ],
                     "target": "674909039d56f9113ec815de",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 }
             ]
         },
@@ -1426,14 +1425,14 @@
                     "id": "674909adcbf167526cc5ea65",
                     "index": 0,
                     "type": "Experience",
-                    "value": "6500"
+                    "value": 6500
                 },
                 {
                     "id": "674909b3b4e51eabe7b514a8",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.1"
+                    "value": 0.1
                 },
                 {
                     "findInRaid": true,
@@ -1450,7 +1449,7 @@
                     ],
                     "target": "674909be0056815d986254a2",
                     "type": "Item",
-                    "value": "64503"
+                    "value": 64503
                 },
                 {
                     "id": "674909c82ab9d12df2f0cbc4",
@@ -1539,14 +1538,14 @@
                     "id": "67490a0340384ad80c11479b",
                     "index": 0,
                     "type": "Experience",
-                    "value": "13023"
+                    "value": 13023
                 },
                 {
                     "id": "67490a083c05a901cb7293d4",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.1"
+                    "value": 0.1
                 },
                 {
                     "findInRaid": true,
@@ -1563,7 +1562,7 @@
                     ],
                     "target": "67490a17c46a38878cd0a41f",
                     "type": "Item",
-                    "value": "35895"
+                    "value": 35895
                 },
                 {
                     "findInRaid": true,
@@ -1580,7 +1579,7 @@
                     ],
                     "target": "67490a2b9c5adc755380d9f9",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 }
             ]
         },
@@ -1624,7 +1623,7 @@
                     "oneSessionOnly": false,
                     "parentId": "",
                     "type": "Elimination",
-                    "value": "1",
+                    "value": 1,
                     "visibilityConditions": []
                 }
             ],
@@ -1737,7 +1736,7 @@
                     ],
                     "target": "67490aa6d75e3b0f653dcda7",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 }
             ],
             "Success": [
@@ -1745,14 +1744,14 @@
                     "id": "67490b0a51b59d80a86953e3",
                     "index": 0,
                     "type": "Experience",
-                    "value": "21033"
+                    "value": 21033
                 },
                 {
                     "id": "67490b1067820be54c1b069d",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "id": "67490b1599fa913ee74f18cd",
@@ -1962,7 +1961,7 @@
                     ],
                     "target": "67490bc3a973616b752ae7ae",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 }
             ],
             "Success": [
@@ -1970,14 +1969,14 @@
                     "id": "67490c8ea012f5361df401f2",
                     "index": 0,
                     "type": "Experience",
-                    "value": "15302"
+                    "value": 15302
                 },
                 {
                     "id": "67490c9625a13ee5968518ff",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -1994,7 +1993,7 @@
                     ],
                     "target": "67490ca410bad0571f623251",
                     "type": "Item",
-                    "value": "99583"
+                    "value": 99583
                 },
                 {
                     "findInRaid": true,
@@ -2011,7 +2010,7 @@
                     ],
                     "target": "67490cbe4d2483b6518ecd39",
                     "type": "Item",
-                    "value": "2"
+                    "value": 2
                 },
                 {
                     "id": "67490cc93cbc1d010a6ddc00",
@@ -2208,7 +2207,7 @@
                     ],
                     "target": "67490d53816599928a6db697",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 }
             ],
             "Success": [
@@ -2216,14 +2215,14 @@
                     "id": "67490d76646e9f92b02b2d19",
                     "index": 0,
                     "type": "Experience",
-                    "value": "21033"
+                    "value": 21033
                 },
                 {
                     "id": "67490d7c7f08c352c38d4be1",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "id": "67490d831febdfd057595141",
@@ -2341,14 +2340,14 @@
                     "id": "6749113e28d56a31dd040009",
                     "index": 0,
                     "type": "Experience",
-                    "value": "21033"
+                    "value": 21033
                 },
                 {
                     "id": "6749114228a53b9b0409946a",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -2365,7 +2364,7 @@
                     ],
                     "target": "6749114be4e44dcdc826b106",
                     "type": "Item",
-                    "value": "350000"
+                    "value": 350000
                 },
                 {
                     "id": "674b5f186fa178ed819225aa",
@@ -2672,7 +2671,7 @@
                     ],
                     "target": "674911ec30a0e81d039c4eb8",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 }
             ],
             "Success": [
@@ -2680,14 +2679,14 @@
                     "id": "6749123f2cdf609848ecf486",
                     "index": 0,
                     "type": "Experience",
-                    "value": "31200"
+                    "value": 31200
                 },
                 {
                     "id": "674912434de8868b3dcdb423",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.5"
+                    "value": 0.5
                 },
                 {
                     "id": "674912497837a9887a6f1f29",
@@ -2834,7 +2833,7 @@
                     "id": "674912c3f04bee3bb5f11a4d",
                     "index": 0,
                     "type": "Experience",
-                    "value": "15302"
+                    "value": 15302
                 },
                 {
                     "findInRaid": true,
@@ -2851,7 +2850,7 @@
                     ],
                     "target": "674912cea66598004855e01a",
                     "type": "Item",
-                    "value": "64503"
+                    "value": 64503
                 },
                 {
                     "findInRaid": true,
@@ -2868,7 +2867,7 @@
                     ],
                     "target": "674912dc85c6ae694dc7b3dc",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 },
                 {
                     "id": "674912e5e7a9ce41d8ad8e4c",
@@ -3050,7 +3049,7 @@
                     ],
                     "target": "67491353c53aa9ba51374f4e",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 }
             ],
             "Success": [
@@ -3058,7 +3057,7 @@
                     "id": "674913c2ff55df865b35e31e",
                     "index": 0,
                     "type": "Experience",
-                    "value": "15302"
+                    "value": 15302
                 },
                 {
                     "findInRaid": true,
@@ -3075,7 +3074,7 @@
                     ],
                     "target": "674913cb8ac2720e605a5a5a",
                     "type": "Item",
-                    "value": "83290"
+                    "value": 83290
                 },
                 {
                     "id": "674913d28a6fe510f98f96c3",
@@ -3202,7 +3201,7 @@
                     "id": "674914097b5fa248413eb82f",
                     "index": 0,
                     "type": "Experience",
-                    "value": "17302"
+                    "value": 17302
                 },
                 {
                     "findInRaid": true,
@@ -3219,7 +3218,7 @@
                     ],
                     "target": "674915207277eb63e99af7c7",
                     "type": "Item",
-                    "value": "83290"
+                    "value": 83290
                 },
                 {
                     "id": "6749152d525df6cffc3950bc",
@@ -3348,7 +3347,7 @@
                     "id": "674915544ef8664e91bc9f09",
                     "index": 0,
                     "type": "Experience",
-                    "value": "17302"
+                    "value": 17302
                 },
                 {
                     "findInRaid": true,
@@ -3365,7 +3364,7 @@
                     ],
                     "target": "6749155fdc382f086cf0f07f",
                     "type": "Item",
-                    "value": "83290"
+                    "value": 83290
                 },
                 {
                     "id": "674915679958f44e39d8d790",
@@ -3497,14 +3496,14 @@
                     "id": "67491598b28e883d2fdace8c",
                     "index": 0,
                     "type": "Experience",
-                    "value": "11500"
+                    "value": 11500
                 },
                 {
                     "id": "6749159ce89f7260e86c2fc1",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -3521,7 +3520,7 @@
                     ],
                     "target": "674915a7371c14be36bb7dfa",
                     "type": "Item",
-                    "value": "49560"
+                    "value": 49560
                 },
                 {
                     "id": "674915b0bf6c6783fecfb4fb",
@@ -3653,14 +3652,14 @@
                     "id": "674915f0ddce282d47659eef",
                     "index": 0,
                     "type": "Experience",
-                    "value": "11500"
+                    "value": 11500
                 },
                 {
                     "id": "674915f71402324099ce78b4",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -3677,7 +3676,7 @@
                     ],
                     "target": "674915ffc568f86e976afdc9",
                     "type": "Item",
-                    "value": "49560"
+                    "value": 49560
                 },
                 {
                     "id": "6749160718a72f532d3833aa",
@@ -3809,14 +3808,14 @@
                     "id": "67497061568ac66bd827d4ae",
                     "index": 0,
                     "type": "Experience",
-                    "value": "11500"
+                    "value": 11500
                 },
                 {
                     "id": "67497061db54948011dc2bf0",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -3833,7 +3832,7 @@
                     ],
                     "target": "67497061310e29b39894fb09",
                     "type": "Item",
-                    "value": "49560"
+                    "value": 49560
                 },
                 {
                     "id": "67497061694d4ec44e1d404b",
@@ -3850,16 +3849,16 @@
                     "type": "AssortmentUnlock"
                 },
                 {
-                    "id": "67497061694d4ec44e1d404b",
+                    "id": "6b1b020b4355a39ab947458c",
                     "index": 4,
                     "items": [
                         {
-                            "_id": "6749707e73ba77e2fe023a8b",
+                            "_id": "6b1b01eb3540f856384a7cbd",
                             "_tpl": "67124dcfa3541f2a1f0e788b"
                         }
                     ],
                     "loyaltyLevel": 3,
-                    "target": "6749707e73ba77e2fe023a8b",
+                    "target": "6b1b01eb3540f856384a7cbd",
                     "traderId": "6748edbcb936f1098d4303e4",
                     "type": "AssortmentUnlock"
                 }
@@ -3867,8 +3866,8 @@
         },
         "secretQuest": false,
         "side": "Pmc",
-        "startedMessageText": "Legs_Shotgun startedMessageText",
-        "successMessageText": "Legs_Shotgun successMessageText",
+        "startedMessageText": "67496f900bc4133ae1e2a8c3 startedMessageText",
+        "successMessageText": "67496f900bc4133ae1e2a8c3 successMessageText",
         "traderId": "6748edbcb936f1098d4303e4",
         "type": "Elimination"
     },
@@ -3976,14 +3975,14 @@
                     "id": "6749164c5db855ae44f8ff76",
                     "index": 0,
                     "type": "Experience",
-                    "value": "15302"
+                    "value": 15302
                 },
                 {
                     "id": "674916502440da5b80c1d995",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -4000,7 +3999,7 @@
                     ],
                     "target": "6749165ae057619fb3223edd",
                     "type": "Item",
-                    "value": "99583"
+                    "value": 99583
                 },
                 {
                     "findInRaid": true,
@@ -4017,7 +4016,7 @@
                     ],
                     "target": "674916688dc452df4b97a203",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 },
                 {
                     "id": "6749166fdb804ef02fba48ba",
@@ -4166,7 +4165,7 @@
                     "id": "6749169da0a03dfa4d0ad2c4",
                     "index": 0,
                     "type": "Experience",
-                    "value": "15302"
+                    "value": 15302
                 },
                 {
                     "findInRaid": true,
@@ -4183,7 +4182,7 @@
                     ],
                     "target": "674916a51bffcebc8b3830be",
                     "type": "Item",
-                    "value": "64503"
+                    "value": 64503
                 },
                 {
                     "findInRaid": true,
@@ -4200,7 +4199,7 @@
                     ],
                     "target": "674916b780a737d62580e9b1",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 },
                 {
                     "id": "674916c699014df969f42a8b",
@@ -4217,58 +4216,58 @@
                     "type": "AssortmentUnlock"
                 },
                 {
-                    "id": "674916c699014df969f42a8b",
+                    "id": "6b1b02b17bcb2f291eb6dbc7",
                     "index": 4,
                     "items": [
                         {
-                            "_id": "674961057a3557e204da2a91",
+                            "_id": "6b1b0272843eb27b8c3c9729",
                             "_tpl": "669fa3d876116c89840b1217"
                         }
                     ],
                     "loyaltyLevel": 3,
-                    "target": "674961057a3557e204da2a91",
+                    "target": "6b1b0272843eb27b8c3c9729",
                     "traderId": "6748edbcb936f1098d4303e4",
                     "type": "AssortmentUnlock"
                 },
                 {
-                    "id": "674916c699014df969f42a8b",
+                    "id": "6b1b027b63124250067667cc",
                     "index": 5,
                     "items": [
                         {
-                            "_id": "674961057a3557e204da2a91",
+                            "_id": "6b1b027e8833b06c4d2cad4b",
                             "_tpl": "669fa3f88abd2662d80eee77"
                         }
                     ],
                     "loyaltyLevel": 3,
-                    "target": "674961057a3557e204da2a91",
+                    "target": "6b1b027e8833b06c4d2cad4b",
                     "traderId": "6748edbcb936f1098d4303e4",
                     "type": "AssortmentUnlock"
                 },
                 {
-                    "id": "674916c699014df969f42a8b",
+                    "id": "6b1b0286dbd7654988c4c200",
                     "index": 7,
                     "items": [
                         {
-                            "_id": "674961057a3557e204da2a91",
+                            "_id": "6b1b0288456f7dd03a2001d1",
                             "_tpl": "668fe5a998b5ad715703ddd6"
                         }
                     ],
                     "loyaltyLevel": 3,
-                    "target": "674961057a3557e204da2a91",
+                    "target": "6b1b0288456f7dd03a2001d1",
                     "traderId": "6748edbcb936f1098d4303e4",
                     "type": "AssortmentUnlock"
                 },
                 {
-                    "id": "674916c699014df969f42a8b",
+                    "id": "6b1b028e748d4c8f0d37010c",
                     "index": 8,
                     "items": [
                         {
-                            "_id": "674961057a3557e204da2a91",
+                            "_id": "6b1b029117cf1a74930f3216",
                             "_tpl": "669fa409933e898cce0c2166"
                         }
                     ],
                     "loyaltyLevel": 3,
-                    "target": "674961057a3557e204da2a91",
+                    "target": "6b1b029117cf1a74930f3216",
                     "traderId": "6748edbcb936f1098d4303e4",
                     "type": "AssortmentUnlock"
                 },
@@ -4277,7 +4276,7 @@
                     "index": 9,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.1"
+                    "value": 0.1
                 }
             ]
         },
@@ -4402,14 +4401,14 @@
                     "id": "67490f22896f36eeebde9db8",
                     "index": 0,
                     "type": "Experience",
-                    "value": "5000"
+                    "value": 5000
                 },
                 {
                     "id": "67490f27fa5b7375b067e689",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.1"
+                    "value": 0.1
                 },
                 {
                     "findInRaid": true,
@@ -4426,7 +4425,7 @@
                     ],
                     "target": "67490f32c54bd9bd7c4ef515",
                     "type": "Item",
-                    "value": "49560"
+                    "value": 49560
                 },
                 {
                     "findInRaid": true,
@@ -4443,7 +4442,7 @@
                     ],
                     "target": "67490f449e3e11e4b6a1b55a",
                     "type": "Item",
-                    "value": "1"
+                    "value": 1
                 },
                 {
                     "id": "67490f4be5fc4b6bbd95c660",
@@ -4521,7 +4520,6 @@
         "isKey": false,
         "secretQuest": false,
         "side": "Pmc",
-        "sideExclusive": "Pmc",
         "description": "6749209005d6bef210e9c408 description",
         "startedMessageText": "6749209005d6bef210e9c408 startedMessageText",
         "successMessageText": "6749209005d6bef210e9c408 successMessageText",
@@ -4586,11 +4584,7 @@
                                     "6680304edadb7aa61d00cef0",
                                     "668e71a8dadf42204c032ce1",
                                     "66992b349950f5f4cd06029f"
-                                ],
-                                "weaponModsInclusive": [],
-                                "weaponModsExclusive": [],
-                                "equipmentInclusive": [],
-                                "equipmentExclusive": []
+                                ]
                             }
                         ],
                         "id": "67492090642aff03634ee35a"
@@ -4635,7 +4629,7 @@
                     "id": "6749209020c54b1a3e724c16",
                     "index": 0,
                     "type": "Experience",
-                    "value": "5000",
+                    "value": 5000,
                     "unknown": false
                 },
                 {
@@ -4654,7 +4648,7 @@
                     ],
                     "target": "67492090f36b64886df812ec",
                     "type": "Item",
-                    "value": "28594",
+                    "value": 28594,
                     "unknown": false
                 },
                 {
@@ -4703,7 +4697,6 @@
         "isKey": false,
         "secretQuest": false,
         "side": "Pmc",
-        "sideExclusive": "Pmc",
         "description": "6749694a6f049d5d0320be24 description",
         "startedMessageText": "6749694a6f049d5d0320be24 startedMessageText",
         "successMessageText": "6749694a6f049d5d0320be24 successMessageText",
@@ -4772,9 +4765,7 @@
                                     "66992b349950f5f4cd06029f"
                                 ],
                                 "weaponModsInclusive": [],
-                                "weaponModsExclusive": [],
-                                "equipmentInclusive": [],
-                                "equipmentExclusive": []
+                                "weaponModsExclusive": []
                             }
                         ],
                         "id": "6749694a06550f0e7d021881"
@@ -4819,7 +4810,7 @@
                     "id": "6749694a8b22d9290fb12564",
                     "index": 0,
                     "type": "Experience",
-                    "value": "6000",
+                    "value": 6000,
                     "unknown": false
                 },
                 {
@@ -4838,7 +4829,7 @@
                     ],
                     "target": "6749694a495d8df9aaa31c6a",
                     "type": "Item",
-                    "value": "1",
+                    "value": 1,
                     "unknown": false
                 },
                 {
@@ -4953,14 +4944,14 @@
                     "id": "674ab4b66e3aef602a690838",
                     "index": 0,
                     "type": "Experience",
-                    "value": "15022"
+                    "value": 15022
                 },
                 {
                     "id": "674ab4b6ef3e520ea0ad19c5",
                     "index": 1,
                     "target": "6748edbcb936f1098d4303e4",
                     "type": "TraderStanding",
-                    "value": "0.2"
+                    "value": 0.2
                 },
                 {
                     "findInRaid": true,
@@ -4977,7 +4968,7 @@
                     ],
                     "target": "674ab4b6556ae4e0d0be8bab",
                     "type": "Item",
-                    "value": "25023"
+                    "value": 25023
                 }
             ]
         },
@@ -5090,7 +5081,7 @@
                     "id": "67d51eef76d158e2e5f09e7d",
                     "index": 0,
                     "type": "Experience",
-                    "value": "2500"
+                    "value": 2500
                 },
                 {
                     "availableInGameEditions": [],
@@ -5131,7 +5122,7 @@
                     "items": [
                         {
                             "_id": "67d52704084be54b1dd07334",
-                            "_tpl": "679d31db3d176182a2adfd86"
+                            "_tpl": "67e343112c5ed0143e3c74eb"
                         }
                     ],
                     "loyaltyLevel": 1,
@@ -5210,11 +5201,11 @@
                     ],
                     "value": 1,
                     "visibilityConditions": [
-                      {
-                        "conditionType": "CompleteCondition",
-                        "id": "69afabf5ee098493a4f0bd7f",
-                        "target": "69afab23b168dd68a7a93e49"
-                      }
+                        {
+                            "conditionType": "CompleteCondition",
+                            "id": "69afabf5ee098493a4f0bd7f",
+                            "target": "69afab23b168dd68a7a93e49"
+                        }
                     ]
                 }
             ],
@@ -5254,7 +5245,7 @@
                     "id": "69afab40e6d49f91bddc6ee6",
                     "index": 0,
                     "type": "Experience",
-                    "value": "2500"
+                    "value": 2500
                 },
                 {
                     "availableInGameEditions": [],

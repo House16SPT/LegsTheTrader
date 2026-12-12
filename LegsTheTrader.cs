@@ -4,9 +4,13 @@ using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Eft.Common.Tables;
 using SPTarkov.Server.Core.Models.Spt.Config;
 using SPTarkov.Server.Core.Models.Spt.Mod;
+using SPTarkov.Server.Core.Models.Spt.Tables;
 using SPTarkov.Server.Core.Routers;
 using SPTarkov.Server.Core.Utils;
+using System.Diagnostics;
 using System.Reflection;
+using WTTServerCommonLib.Services;
+using WTTServerCommonLib.Services.ItemServiceHelpers;
 using Path = System.IO.Path;
 
 
@@ -41,6 +45,7 @@ public class AddTraderWithAssortJson(
     SPTarkov.Server.Core.Helpers.Server.ModHelper modHelper,
     ImageRouter imageRouter,
     TraderConfig traderConfig,
+    TemplateTable templateTable,
     RagfairConfig ragfairConfig,
     TimeUtil timeUtil,
     AddCustomTraderHelper addCustomTraderHelper, // This is a custom class we add for this mod, we made it injectable so it can be accessed like other classes here
@@ -48,6 +53,15 @@ public class AddTraderWithAssortJson(
 )
     : IOnLoad
 {
+    private const string GunConnoisseurId = "66a75b44243a6548ff5e5ff9";
+
+    private static readonly Dictionary<string, string> GunCalibers = new()
+    {
+        ["69adc1296e219c567098c450"] = "7.62x54 R",
+        ["694335c757b4898c5ea65ce0"] = "9x39",
+        ["69c36c0a382b750bcdc01658"] = "9x19",
+    };
+
     public async Task OnLoadAsync(CancellationToken cancellationToken)
     {
         // A path to the mods files we use below
@@ -87,7 +101,70 @@ public class AddTraderWithAssortJson(
         // Save the data we loaded above into the trader we've made
         addCustomTraderHelper.OverwriteTraderAssort(traderBase.Id, assort);
 
+        var weapQuest = modHelper.GetJsonDataFromFile<Dictionary<string, List<string>>>(pathToMod,"data/quests.jsonc");
+
+        addWeaponToQuests(weapQuest);
+
         logger.Success("[LEGS] Legs Loaded: Happy Building!");
 
+    }
+
+    void addWeaponToQuests(Dictionary<string, List<string>>weapQuest)
+    {
+        bool debug = true;
+        var quests = templateTable.Quests;
+        foreach (var (weapon,qIDs) in weapQuest){
+            //logger.Critical(weapon);
+            foreach (var wQuest in qIDs)
+            {
+                //logger.Critical("Key found");
+                if (!quests.TryGetValue(wQuest,out var quest))
+                {
+                    continue;
+                }
+
+                if (quest.Conditions == null) continue;
+                if (quest.Conditions.AvailableForFinish == null) continue;
+
+                
+                foreach (var condition in quest.Conditions.AvailableForFinish)
+                {
+                    //logger.Critical("condition");
+                    if (condition == null) continue;
+
+                    if (condition.ConditionType is "HandoverItem" or "FindItem" or "SellItemToTrader")
+                    {
+                        if (condition.Target?.List is not { Count: > 0 } targets) continue;
+                        if (!targets.Contains(weapon))
+                        {
+                            condition.Target.List.Add(weapon);
+                            if (debug) logger.Info($"[LEGS] Added {weapon} to {quest.QuestName} (target {condition.Id})");
+                        }
+                    }
+
+                    if (condition.Counter == null) continue;
+                    if (condition.Counter.Conditions == null) continue;
+
+                    foreach (var counter in condition.Counter.Conditions)
+                    {
+                        if (counter == null) continue;
+                        if (counter.Weapon == null || counter.Weapon.Count == 0) continue;
+
+                        if (quest.Id == GunConnoisseurId)
+                        {
+                            //check our weapon caliber from dictionary, output caliber
+                            if (!GunCalibers.TryGetValue(weapon, out var caliber)) continue;
+                            //check for the counters weapon caliber and if not applicable to current caliber continue
+                            if (counter.WeaponCaliber == null || !counter.WeaponCaliber.Contains(caliber))continue;
+                        }
+
+                        //add weapon to counter and if debug enable print dialogue
+                        if(counter.Weapon.Add(weapon) && debug){
+                            if(debug) logger.Info($"[LEGS] Added {weapon} to quest: {quest.QuestName} (target {counter.Id})");
+                        }
+                    }
+                }
+            }
+        }
     }
 }

@@ -595,7 +595,7 @@
                     ],
                     "target": "6749026263fb4736b1c58dd7",
                     "type": "Item",
-                    "value": 25000
+                    "value": 98372
                 },
                 {
                     "id": "6749027086aeefed3698b667",
@@ -1318,9 +1318,7 @@
                     "counter": {
                         "conditions": [
                             {
-                                "bodyPart": [
-                                    ""
-                                ],
+                                "bodyPart": [],
                                 "compareMethod": ">=",
                                 "conditionType": "Kills",
                                 "daytime": {
@@ -1556,7 +1554,7 @@
                             "_id": "67490a17c46a38878cd0a41f",
                             "_tpl": "5449016a4bdc2d6f028b456f",
                             "upd": {
-                                "StackObjectsCount": 98372
+                                "StackObjectsCount": 35895
                             }
                         }
                     ],
@@ -1987,7 +1985,7 @@
                             "_id": "67490ca410bad0571f623251",
                             "_tpl": "5449016a4bdc2d6f028b456f",
                             "upd": {
-                                "StackObjectsCount": 150303
+                                "StackObjectsCount": 99583
                             }
                         }
                     ],
@@ -3731,7 +3729,7 @@
                                 "enemyEquipmentExclusive": [],
                                 "enemyEquipmentInclusive": [],
                                 "enemyHealthEffects": [],
-                                "id": "67496f900bc4133ae1e2a8c3",
+                                "id": "6b1cec141d9cbfe392044c5e",
                                 "resetOnSessionEnd": false,
                                 "savageRole": [],
                                 "target": "AnyPmc",
@@ -4056,9 +4054,7 @@
                     "counter": {
                         "conditions": [
                             {
-                                "bodyPart": [
-                                    ""
-                                ],
+                                "bodyPart": [],
                                 "compareMethod": ">=",
                                 "conditionType": "Kills",
                                 "daytime": {
@@ -4560,8 +4556,7 @@
                                 "savageRole": [],
                                 "target": "AnyPmc",
                                 "value": 1,
-                                "weapon": [],
-                                "weaponCaliber": [
+                                "weapon": [                                    
                                     "5926bb2186f7744b1c6c6e60",
                                     "5d2f0d8048f0356c925bc3b0",
                                     "5ba26383d4351e00334c93d9",
@@ -4584,7 +4579,8 @@
                                     "6680304edadb7aa61d00cef0",
                                     "668e71a8dadf42204c032ce1",
                                     "66992b349950f5f4cd06029f"
-                                ]
+                                ],
+                                "weaponCaliber": []
                             }
                         ],
                         "id": "67492090642aff03634ee35a"
@@ -4739,8 +4735,7 @@
                                 "savageRole": [],
                                 "target": "AnyPmc",
                                 "value": 1,
-                                "weapon": [],
-                                "weaponCaliber": [
+                                "weapon": [
                                     "5926bb2186f7744b1c6c6e60",
                                     "5d2f0d8048f0356c925bc3b0",
                                     "5ba26383d4351e00334c93d9",
@@ -4764,6 +4759,7 @@
                                     "668e71a8dadf42204c032ce1",
                                     "66992b349950f5f4cd06029f"
                                 ],
+                                "weaponCaliber": [],
                                 "weaponModsInclusive": [],
                                 "weaponModsExclusive": []
                             }
@@ -4789,7 +4785,7 @@
                     "dispersion": 0,
                     "dynamicLocale": false,
                     "globalQuestCounterId": "",
-                    "id": "6749209005d6bef210e9c408",
+                    "id": "6b1cec45cbd4a332db04e973",
                     "index": 0,
                     "parentId": "",
                     "status": [
@@ -5190,7 +5186,7 @@
                     "dynamicLocale": false,
                     "globalQuestCounterId": "",
                     "id": "69afab2734c55262a2e3eb0b",
-                    "index": 0,
+                    "index": 1,
                     "isEncoded": false,
                     "maxDurability": 100,
                     "minDurability": 0,
@@ -5215,7 +5211,7 @@
                     "conditionType": "Quest",
                     "dynamicLocale": false,
                     "globalQuestCounterId": "",
-                    "id": "67d51ee804c79b497d72f01d",
+                    "id": "6b1cec930428a1ffc047430f",
                     "index": 0,
                     "parentId": "",
                     "status": [

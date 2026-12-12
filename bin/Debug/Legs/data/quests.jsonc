@@ -12,25 +12,34 @@
         "5c0be13186f7746f016734aa", //Psycho Sniper
         "6764174c86addd02bc033d68", //Connections Up North
         "66a75b44243a6548ff5e5ff9", //Gun Connoisseur
-        "673f629c5b555b53460cf827",  //Building foundations
-        "6746053b5b555b53460d9896"  //Key Partner
+        "673f629c5b555b53460cf827", //Building foundations
+        "6746053b5b555b53460d9896", //Key Partner
+        "6748e8ca5974253b756ff1cd", //Dialed In 1
+        "6748e8e54424d92460db6840", //Dialed In 2
+        "6748e8f52e5d55a4e3e16a04"  //Dialed In 3
     ],
     "694335c757b4898c5ea65ce0":[ //m4c9
         "66a75b44243a6548ff5e5ff9", //Gun Connoisseur
         "64e7b9bffd30422ed03dad38", //Gendarmerie - District Patrol 
         "5a27bb8386f7741c770d2d0a", //Wet Job - Part 1
         "63a9b229813bba58a50c9ee5", //Worst Job in the World
-        "6746053b5b555b53460d9896",  //Key Partner
+        "6746053b5b555b53460d9896", //Key Partner
         "673f629c5b555b53460cf827"  //Building foundations
     ],
     "69aef128af73d73b4e0ce546":[ //mk14
         "673f629c5b555b53460cf827", //Building foundations
-        "6746053b5b555b53460d9896"  //Key Partner
+        "6746053b5b555b53460d9896", //Key Partner
+        "6748e51ee59e81a06d7ce8f5", //Advantage of range 1
+        "6748eab7780a792f2819e296", //Advantage of range 2
+        "6748e76bb7d0b1d564dec453"  //Advantage of range 3
     ],
     "69c36c0a382b750bcdc01658":[ //stm9
         "673f629c5b555b53460cf827", //Building foundations
-        "6746053b5b555b53460d9896",  //Key Partner
+        "6746053b5b555b53460d9896", //Key Partner
         "64e7b9a4aac4cd0a726562cb", //Gendarmerie - Tickets
-        "66a75b44243a6548ff5e5ff9"  //Gun Connoisseur
+        "66a75b44243a6548ff5e5ff9", //Gun Connoisseur
+        "6748ec06294fab1ac1855a4e", //Bullet Hose
+        "6749209005d6bef210e9c408", //Bullet Hose 2
+        "6749694a6f049d5d0320be24"  //bullet hose 3
     ]
 }

@@ -21,7 +21,7 @@ public record ModMetadata : IModMetadata
     public  string Name { get; init; } = "Legs";
     public  string Author { get; init; } = "House16";
     public  List<string>? Contributors { get; init; } = ["Clodan", "CWX"];
-    public  SemanticVersioning.Version Version { get; init; } = new("3.0.0");
+    public  SemanticVersioning.Version Version { get; init; } = new("3.0.1");
     public  SemanticVersioning.Range SptVersion { get; init; } = new("~4.1.0");
     public  List<string>? Incompatibilities { get; init; } = [];
     public  Dictionary<string, SemanticVersioning.Range>? ModDependencies { get; init; } = new()

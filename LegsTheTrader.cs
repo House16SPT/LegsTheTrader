@@ -37,8 +37,8 @@ public record ModMetadata : IModMetadata
 /// Feel free to use this as a base for your mod
 /// </summary>
 [Injectable(TypePriority = OnLoadOrder.TraderRegistration)]
-public class AddTraderWithAssortJson(
-    ISptLogger<AddTraderWithAssortJson> logger,
+public class Legs(
+    ISptLogger<Legs> logger,
     SPTarkov.Server.Core.Helpers.Server.ModHelper modHelper,
     ImageRouter imageRouter,
     TraderConfig traderConfig,

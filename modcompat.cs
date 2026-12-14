@@ -69,6 +69,5 @@ public class LegsModCompat(
             }
         }
         return added; //returns how many additions were made. 
-        //for us this should be 1 each function call as legs quests dont have multiple finish conditions
     }
 }

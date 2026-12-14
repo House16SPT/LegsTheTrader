@@ -7,10 +7,7 @@ using SPTarkov.Server.Core.Models.Spt.Mod;
 using SPTarkov.Server.Core.Models.Spt.Tables;
 using SPTarkov.Server.Core.Routers;
 using SPTarkov.Server.Core.Utils;
-using System.Diagnostics;
 using System.Reflection;
-using WTTServerCommonLib.Services;
-using WTTServerCommonLib.Services.ItemServiceHelpers;
 using Path = System.IO.Path;
 
 
@@ -137,9 +134,10 @@ public class AddTraderWithAssortJson(
                         if (condition.Target?.List is not { Count: > 0 } targets) continue;
                         if (!targets.Contains(weapon))
                         {
-                            condition.Target.List.Add(weapon);
+                            targets.Add(weapon);
                             if (debug) logger.Info($"[LEGS] Added {weapon} to {quest.QuestName} (target {condition.Id})");
                         }
+                        continue;
                     }
 
                     if (condition.Counter == null) continue;
@@ -160,7 +158,7 @@ public class AddTraderWithAssortJson(
 
                         //add weapon to counter and if debug enable print dialogue
                         if(counter.Weapon.Add(weapon) && debug){
-                            if(debug) logger.Info($"[LEGS] Added {weapon} to quest: {quest.QuestName} (target {counter.Id})");
+                            logger.Info($"[LEGS] Added {weapon} to quest: {quest.QuestName} (target {counter.Id})");
                         }
                     }
                 }

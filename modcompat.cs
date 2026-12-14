@@ -16,7 +16,7 @@ public class LegsModCompat(
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
         var pathToMod = modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly());
-        var catagories = modHelper.GetJsonDataFromFile<Dictionary<string,string>>(pathToMod,"data/catagories.jsonc");
+        var catagories = modHelper.GetJsonDataFromFile<Dictionary<string,string>>(pathToMod,"data/catagories.json");
         var catagorieIDs = catagories.Values.ToHashSet();
         var modQuest = modHelper.GetJsonDataFromFile<Dictionary<string, List<string>>>(pathToMod,"data/mQuests.jsonc");
 

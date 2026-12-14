@@ -11,29 +11,30 @@ public class LegsModCompat(
     ISptLogger<LegsModCompat> logger,
     TemplateTable templateTable,
     SPTarkov.Server.Core.Helpers.Server.ModHelper modHelper
-    
 ) : IOnLoad
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
-        // your logic here
         var pathToMod = modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly());
         var catagories = modHelper.GetJsonDataFromFile<Dictionary<string,string>>(pathToMod,"data/catagories.jsonc");
         var catagorieIDs = catagories.Values.ToHashSet();
-
         var modQuest = modHelper.GetJsonDataFromFile<Dictionary<string, List<string>>>(pathToMod,"data/mQuests.jsonc");
 
+
+        //create a dictionary of weaponIDs with their value being their parent ID
         Dictionary<string,string> weapons = templateTable.Items.Values
             .Where(x => catagorieIDs.Contains(x.Parent.ToString()))
             .ToDictionary(x=>x.Id.ToString(),x=>x.Parent.ToString()); // ID : Parent
 
         var added = 0;
-
+        
         foreach (var (weapon,parentId) in weapons)
         {
+            //check the weapons parent id against our legs quest list.
             if(!modQuest.TryGetValue(parentId, out var quests)) continue;
             foreach(var quest in quests)
             {
+                //if quest is within the correct parent group send to addweapon function.
                 added += addweapon(quest,weapon);
             }
         }
@@ -45,6 +46,7 @@ public class LegsModCompat(
 
     private int addweapon(string q,string weapon)
     {
+        //checks if there is a typo in the questid before heading into database
         if (!templateTable.Quests.TryGetValue(q, out var quest))
         {
             logger.Warning($"[LEGS] Quest {q} not found");
@@ -55,6 +57,7 @@ public class LegsModCompat(
         if (quest.Conditions.AvailableForFinish == null) return 0;
 
         var added = 0;
+        //traverse the quest and add the weapon id
         foreach (var condition in quest.Conditions.AvailableForFinish)
         {
             if (condition.Counter == null) continue;
@@ -65,6 +68,7 @@ public class LegsModCompat(
                 if (counter.Weapon.Add(weapon)) added++;
             }
         }
-        return added;
+        return added; //returns how many additions were made. 
+        //for us this should be 1 each function call as legs quests dont have multiple finish conditions
     }
 }

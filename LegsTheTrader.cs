@@ -103,13 +103,13 @@ public class AddTraderWithAssortJson(
 
         var weapQuest = modHelper.GetJsonDataFromFile<Dictionary<string, List<string>>>(pathToMod,"data/vQuests.jsonc");
 
-        addWeaponToVanillaQuests(weapQuest);
+        addWeaponsToVanillaQuests(weapQuest);
 
         logger.Success("[LEGS] Legs Loaded: Happy Building!");
 
     }
 
-    void addWeaponToVanillaQuests(Dictionary<string, List<string>>weapQuest)
+    void addWeaponsToVanillaQuests(Dictionary<string, List<string>>weapQuest)
     {
         bool debug = false;
         var quests = templateTable.Quests;

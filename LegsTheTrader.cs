@@ -39,7 +39,7 @@ public record ModMetadata : IModMetadata
 /// <summary>
 /// Feel free to use this as a base for your mod
 /// </summary>
-[Injectable(TypePriority = OnLoadOrder.TraderRegistration + 2)]
+[Injectable(TypePriority = OnLoadOrder.TraderRegistration)]
 public class AddTraderWithAssortJson(
     ISptLogger<AddTraderWithAssortJson> logger,
     SPTarkov.Server.Core.Helpers.Server.ModHelper modHelper,
@@ -101,17 +101,17 @@ public class AddTraderWithAssortJson(
         // Save the data we loaded above into the trader we've made
         addCustomTraderHelper.OverwriteTraderAssort(traderBase.Id, assort);
 
-        var weapQuest = modHelper.GetJsonDataFromFile<Dictionary<string, List<string>>>(pathToMod,"data/quests.jsonc");
+        var weapQuest = modHelper.GetJsonDataFromFile<Dictionary<string, List<string>>>(pathToMod,"data/vQuests.jsonc");
 
-        addWeaponToQuests(weapQuest);
+        addWeaponToVanillaQuests(weapQuest);
 
         logger.Success("[LEGS] Legs Loaded: Happy Building!");
 
     }
 
-    void addWeaponToQuests(Dictionary<string, List<string>>weapQuest)
+    void addWeaponToVanillaQuests(Dictionary<string, List<string>>weapQuest)
     {
-        bool debug = true;
+        bool debug = false;
         var quests = templateTable.Quests;
         foreach (var (weapon,qIDs) in weapQuest){
             //logger.Critical(weapon);

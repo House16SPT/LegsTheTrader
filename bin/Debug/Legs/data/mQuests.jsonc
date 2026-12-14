@@ -1,0 +1,27 @@
+{
+    "5447b5e04bdc2d62278b4567":[ //SMG - Bullet Hose
+        "6748ec06294fab1ac1855a4e",
+        "6749209005d6bef210e9c408",
+        "6749694a6f049d5d0320be24"
+    ] ,
+    "5447b6194bdc2d67278b4567":[ //DMR - Advantage of Range
+        "6748e51ee59e81a06d7ce8f5",
+        "6748eab7780a792f2819e296",
+        "6748e76bb7d0b1d564dec453"
+    ],
+    "5447b6094bdc2dc3278b4567":[ //Shotgun - Rest in Pieces
+        "6748e9cb3e2497f94dec4bb0",
+        "6748ea73925107f0a73d4d3e",
+        "67496f900bc4133ae1e2a8c3"
+    ],
+    "5447b5cf4bdc2d65278b4567":[ //Pistol - Pistol Whip
+        "6748e688989e6e1fc75b2358",
+        "6748e89231391d3e98740c4c",
+        "6748eaec93f81646f610f3ea"
+    ],
+    "5447b6254bdc2dc3278b4568":[ //Sniper - Dialed In
+        "6748e8ca5974253b756ff1cd",
+        "6748e8e54424d92460db6840",
+        "6748e8f52e5d55a4e3e16a04"
+    ]
+}

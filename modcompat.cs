@@ -17,13 +17,13 @@ public class LegsModCompat(
     {
         var pathToMod = modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly());
         var catagories = modHelper.GetJsonDataFromFile<Dictionary<string,string>>(pathToMod,"data/catagories.json");
-        var catagorieIDs = catagories.Values.ToHashSet();
+        var catagoryIDs = catagories.Values.ToHashSet();
         var modQuest = modHelper.GetJsonDataFromFile<Dictionary<string, List<string>>>(pathToMod,"data/mQuests.jsonc");
 
 
         //create a dictionary of weaponIDs with their value being their parent ID
         Dictionary<string,string> weapons = templateTable.Items.Values
-            .Where(x => catagorieIDs.Contains(x.Parent.ToString()))
+            .Where(x => catagoryIDs.Contains(x.Parent.ToString()))
             .ToDictionary(x=>x.Id.ToString(),x=>x.Parent.ToString()); // ID : Parent
 
         var added = 0;
@@ -35,16 +35,15 @@ public class LegsModCompat(
             foreach(var quest in quests)
             {
                 //if quest is within the correct parent group send to addweapon function.
-                added += addweapon(quest,weapon);
+                added += AddWeapon(quest,weapon);
             }
         }
-
         logger.Success($"[LEGS] Found {weapons.Count} weapons, made {added} quest additions");
         logger.Success("[LEGS] Post Load Complete");
         return Task.CompletedTask;
     }
 
-    private int addweapon(string q,string weapon)
+    private int AddWeapon(string q,string weapon)
     {
         //checks if there is a typo in the questid before heading into database
         if (!templateTable.Quests.TryGetValue(q, out var quest))

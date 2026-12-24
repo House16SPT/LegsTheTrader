@@ -49,18 +49,6 @@
           "questID": "67d51ed5df0ad2d00ed7f5a9"
       },
       {
-          "_id": "679d31db3d176182a2adfd86",
-          "_tpl": "679d31db3d176182a2adfd86",
-          "parentId": "hideout",
-          "slotId": "hideout",
-          "upd": {
-              "UnlimitedCount": true,
-              "StackObjectsCount": 1
-          },
-          "unlockedOn": "success",
-          "questID": "67d51ed5df0ad2d00ed7f5a9"
-      },
-      {
           "_id": "679de71c3b47fe7f7537f7ff",
           "_tpl": "679de71c3b47fe7f7537f7ff",
           "parentId": "hideout",
@@ -402,7 +390,7 @@
             "StackObjectsCount": 2
         },
         "unlockedOn": "success",
-        "questID": "Legs_SMG1"
+        "questID": "6748ec06294fab1ac1855a4e"
     },
     {
       "_id": "6748feadb7293bd2f20166eb",
@@ -414,7 +402,7 @@
           "StackObjectsCount": 2
       },
       "unlockedOn": "success",
-      "questID": "Legs_SMG1"
+      "questID": "6748ec06294fab1ac1855a4e"
     },
     {
         "_id": "674921f1ee3fcb5aa01e273d",
@@ -683,20 +671,6 @@
       {
         "_id": "69af0453c81428786ac77842",
         "_tpl": "69aef128af73d73b4e0ce546",
-        "parentId": "hideout",
-        "slotId": "hideout",
-        "upd": {
-          "StackObjectsCount": 2,
-          "UnlimitedCount": false,
-          "BuyRestrictionMax": 2,
-          "BuyRestrictionCurrent": 2
-        },
-          "unlockedOn": "success",
-          "questID": "69afab13bad5a63af39930a8"
-      },
-      {
-        "_id": "69c0cffd5e3656870b7a6ae3",
-        "_tpl": "69c0cffd5e3656870b7a6ae3",
         "parentId": "hideout",
         "slotId": "hideout",
         "upd": {
@@ -1094,14 +1068,6 @@
   }
 ]
 ],
-"679d31db3d176182a2adfd86": [
-[
-  {
-    "_tpl": "5449016a4bdc2d6f028b456f",
-    "count": 28000
-  }
-]
-],
 "679de71c3b47fe7f7537f7ff": [
 [
   {
@@ -1200,14 +1166,6 @@
   }
 ]
 ],
-"69c0cffd5e3656870b7a6ae3": [
-[
-  {
-    "_tpl": "5449016a4bdc2d6f028b456f",
-    "count": 65000
-  }
-]
-],
 "69c36c0a382b750bcdc01658": [
 [
   {
@@ -1274,14 +1232,12 @@
 
       "6765d79148caecc924f38301":1,
       "679d31ae779c471efb063dba":1,
-      "679d31db3d176182a2adfd86":1,
       "679de71c3b47fe7f7537f7ff":1,
       "67e343112c5ed0143e3c74eb":1,
 
       "69433ca7f5e645b4ec1113ed":2,
       "69adc09e0ac2e35ff2a955f2":2,
       "69af0453c81428786ac77842":2,
-      "69c0cffd5e3656870b7a6ae3":2,
       "69c36c0a382b750bcdc01658":2
   }
 }

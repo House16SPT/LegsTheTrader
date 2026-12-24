@@ -47,3 +47,4 @@ D:\Legs OFFICIAL\obj\Debug\ref\Legs.dll
 D:\Legs OFFICIAL\bin\Debug\Legs\data\catagories.json
 D:\Legs OFFICIAL\bin\Debug\Legs\Data\mQuests.jsonc
 D:\Legs OFFICIAL\bin\Debug\Legs\Data\vQuests.jsonc
+D:\Legs OFFICIAL\obj\Debug\Legs.csproj.Up2Date
